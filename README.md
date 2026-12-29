@@ -16,14 +16,15 @@ Matrix Operator is designed for people who want a distinctive operator-console f
 - Responsive Home Assistant-native styling with no custom cards or browser animation
 - Deliberately static: no digital-rain effect, tracking, external service, or JavaScript
 
-## Install with HACS
+## Install with Marketplace or HACS
 
-1. In HACS, open **Custom repositories**.
-2. Add `https://github.com/ArrowSK/matrix-operator-theme`.
-3. Select category **Theme**, then download **Matrix Operator**.
-4. Reload themes, then choose **Matrix Operator** from your Home Assistant profile.
+Open **Marketplace** on Home Assistant 2026.11 or later, or **HACS** on earlier versions. Search for **Matrix Operator** and download it.
 
-HACS downloads this repository's theme file to Home Assistant's `themes/` directory. If themes are not already enabled, configure the frontend integration to load that directory.
+If the listing is missing, open **Custom repositories**, add `https://github.com/ArrowSK/matrix-operator-theme` under **Theme**, then download **Matrix Operator**.
+
+In **Developer Tools → Actions**, run `frontend.reload_themes`. Open your profile and choose **Matrix Operator**. Each device can have its own selection.
+
+The store downloads the theme file to Home Assistant's `themes/` directory. If themes are not already enabled, configure the frontend integration to load that directory.
 
 ## Install manually
 
